@@ -1,0 +1,38 @@
+## [2026-12-06] — Producción en Cloudflare Pages
+
+## Corregido
+
+- Se corrigió el servicio de contacto para usar `VITE_API_URL` y llamar correctamente a `/send-email`.
+- Se renombro los archivos de Es.json, En.json y Ru.json a es.json, en.json y ru.json
+
+### Cambios
+
+- Se definió **Cloudflare Pages** como plataforma de producción, dejando Vercel fuera del flujo principal.
+- Se mantuvo la configuración por entornos en `src/environments/`:
+  - desarrollo local con proyectos vacíos visibles;
+  - producción con solo proyectos listos para mostrar.
+- Se agregó `apiUrl` a la configuración de entornos para centralizar la URL del backend.
+- Se corrigió el servicio de contacto para usar `VITE_API_URL` y llamar correctamente a `/send-email`.
+- Se preparó el cambio de `VITE_SITE_URL` para usar el dominio final de Cloudflare.
+
+### Portafolio
+
+- Se agregó un explorador interactivo del código real del portafolio.
+- El explorador muestra carpetas, archivos, números de línea y resaltado con paleta fija de VS Code Dark+.
+- Se añadió `prism-react-renderer` y carga diferida del explorador para no aumentar el bundle inicial.
+- Se incorporó el proyecto “Este portafolio” a la sección Proyectos.
+- Las pestañas de proyectos ahora se enumeran según su posición visible.
+- Los temas blanco, negro y color distinguen correctamente pestañas activas, bordes y marca del navbar.
+- Se añadió la fuente Outfit autoalojada mediante `@fontsource-variable/outfit`.
+
+### SEO y metadatos
+
+- Se actualizó `index.html` con idioma español, título, descripción, favicon, canonical, Open Graph, Twitter Card y JSON-LD.
+- El título del documento cambia con el idioma seleccionado.
+- El color de la barra del navegador se sincroniza con el tema activo.
+
+### Verificación
+
+- `npm run typecheck` ✅
+- `npm run lint` ✅
+- `npm run build` ✅
