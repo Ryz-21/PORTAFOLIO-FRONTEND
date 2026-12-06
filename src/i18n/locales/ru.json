@@ -48,6 +48,10 @@
   "contact.sending": "Отправка...",
   "contact.success": "Сообщение успешно отправлено",
   "contact.error": "Не удалось отправить сообщение",
+  "contact.whatsapp": "Написать в WhatsApp",
+  "contact.whatsappAria": "Связаться через WhatsApp",
+  "contact.gmail": "Написать через Gmail",
+  "contact.gmailAria": "Связаться через Gmail",
 
   "footer.rights": "© {year} — Все права защищены",
   "footer.backToTop": "Наверх ↑",

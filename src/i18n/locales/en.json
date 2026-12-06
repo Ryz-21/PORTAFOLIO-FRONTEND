@@ -48,6 +48,10 @@
   "contact.sending": "Sending...",
   "contact.success": "Message sent successfully",
   "contact.error": "Failed to send the message",
+  "contact.whatsapp": "Message me on WhatsApp",
+  "contact.whatsappAria": "Contact via WhatsApp",
+  "contact.gmail": "Email me on Gmail",
+  "contact.gmailAria": "Contact via Gmail",
 
   "footer.rights": "© {year} — All rights reserved",
   "footer.backToTop": "Back to top ↑",

@@ -48,6 +48,10 @@
   "contact.sending": "Enviando...",
   "contact.success": "Mensaje enviado correctamente",
   "contact.error": "Error al enviar el mensaje",
+  "contact.whatsapp": "Escríbeme por WhatsApp",
+  "contact.whatsappAria": "Contactar por WhatsApp",
+  "contact.gmail": "Escríbeme por Gmail",
+  "contact.gmailAria": "Contactar por Gmail",
 
   "footer.rights": "© {year} — Todos los derechos reservados",
   "footer.backToTop": "Volver arriba ↑",

@@ -1,6 +1,10 @@
 import { useState, type FormEvent } from 'react'
+import { FaWhatsapp } from 'react-icons/fa'
+import { PiPaperPlaneRight } from 'react-icons/pi'
+import { SiGmail } from 'react-icons/si'
 import { sendMessage } from '../service/MessageService'
 import { useLang } from '../context/LangContext'
+import { profile } from '../data/profile'
 
 type Status = 'idle' | 'sending' | 'success' | 'error'
 
@@ -16,6 +20,14 @@ export default function Contacto() {
 	const [email, setEmail] = useState<string>('')
 	const [message, setMessage] = useState<string>('')
 	const [status, setStatus] = useState<Status>('idle')
+	const whatsappUrl = `https://wa.me/${profile.whatsapp}?text=${encodeURIComponent(
+		'Hola Leo, vi tu portafolio y me gustaría conversar contigo.',
+	)}`
+	const emailUrl = `mailto:${profile.email}?subject=${encodeURIComponent(
+		'Contacto desde tu portafolio',
+	)}&body=${encodeURIComponent(
+		'Hola Leo,\n\nMe gustaría conversar contigo sobre una oportunidad.\n\n',
+	)}`
 
 	const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
 		event.preventDefault()
@@ -76,8 +88,9 @@ export default function Contacto() {
 						onChange={(event) => setMessage(event.target.value)}
 						required
 					/>
-					<button type="submit" className="btn-alive w-full py-4 text-xl">
+					<button type="submit" className="btn-alive flex w-full items-center justify-center gap-3 py-4 text-xl">
 						{t('contact.send')}
+						<PiPaperPlaneRight aria-hidden="true" />
 					</button>
 				</form>
 				{status !== 'idle' && (
@@ -89,6 +102,28 @@ export default function Contacto() {
 						{t(statusKey[status])}
 					</p>
 				)}
+				<div>
+					<a
+						href={emailUrl}
+						aria-label={t('contact.gmailAria')}
+						title={t('contact.gmail')}
+						className="gmail-circle focus-visible:outline-2 focus-visible:outline-offset-2"
+					>
+						<span className="whatsapp-label">{t('contact.gmail')}</span>
+						<SiGmail size={22} aria-hidden="true" />
+					</a>
+					<a
+						href={whatsappUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label={t('contact.whatsappAria')}
+						title={t('contact.whatsapp')}
+						className="whatsapp-circle focus-visible:outline-2 focus-visible:outline-offset-2"
+					>
+						<span className="whatsapp-label">{t('contact.whatsapp')}</span>
+						<FaWhatsapp size={24} aria-hidden="true" />
+					</a>
+				</div>
 			</div>
 		</section>
 	)

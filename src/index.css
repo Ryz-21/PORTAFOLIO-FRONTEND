@@ -95,6 +95,168 @@
   color: #eee7df;
 }
 
+.whatsapp-circle {
+  display: inline-flex;
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 50;
+  width: 3.25rem;
+  height: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  overflow: hidden;
+  padding: 0;
+  border: 2px solid currentColor;
+  border-radius: 9999px;
+  color: #000000;
+  transition: all 0.3s ease;
+}
+
+.gmail-circle {
+  display: inline-flex;
+  position: fixed;
+  right: 5.5rem;
+  bottom: 1.5rem;
+  z-index: 50;
+  width: 3.25rem;
+  height: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  overflow: hidden;
+  padding: 0;
+  border: 2px solid currentColor;
+  border-radius: 9999px;
+  color: #000000;
+  transition: all 0.3s ease;
+}
+
+.gmail-circle:hover,
+.gmail-circle:focus-visible {
+  width: 14rem;
+  gap: 0.75rem;
+  padding: 0 1rem;
+  border-radius: 9999px;
+  background: #000000;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.gmail-circle:hover .whatsapp-label,
+.gmail-circle:focus-visible .whatsapp-label {
+  max-width: 11rem;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+html.dark .gmail-circle {
+  color: #ffffff;
+}
+
+html.dark .gmail-circle:hover,
+html.dark .gmail-circle:focus-visible {
+  background: #ffffff;
+  color: #000000;
+}
+
+html.color-mode .gmail-circle {
+  color: #12372c;
+}
+
+html.color-mode .gmail-circle:hover,
+html.color-mode .gmail-circle:focus-visible {
+  background: #12372c;
+  color: #f4efe8;
+}
+
+@media (max-width: 640px) {
+  .gmail-circle {
+    right: 5.25rem;
+  }
+
+  .gmail-circle:hover,
+  .gmail-circle:focus-visible {
+    width: 3.25rem;
+    gap: 0;
+    padding: 0;
+  }
+
+  .gmail-circle:hover .whatsapp-label,
+  .gmail-circle:focus-visible .whatsapp-label {
+    max-width: 0;
+    opacity: 0;
+  }
+}
+
+.whatsapp-label {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(0.5rem);
+  transition:
+    max-width 0.3s ease,
+    opacity 0.2s ease,
+    transform 0.3s ease;
+}
+
+.whatsapp-circle:hover,
+.whatsapp-circle:focus-visible {
+  width: 17rem;
+  gap: 0.75rem;
+  padding: 0 1rem;
+  border-radius: 9999px;
+}
+
+.whatsapp-circle:hover .whatsapp-label,
+.whatsapp-circle:focus-visible .whatsapp-label {
+  max-width: 14rem;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.whatsapp-circle:hover {
+  background: #000000;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+html.dark .whatsapp-circle {
+  color: #ffffff;
+}
+
+html.dark .whatsapp-circle:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+html.color-mode .whatsapp-circle {
+  color: #12372c;
+}
+
+html.color-mode .whatsapp-circle:hover {
+  background: #12372c;
+  color: #f4efe8;
+}
+
+@media (max-width: 640px) {
+  .whatsapp-circle:hover,
+  .whatsapp-circle:focus-visible {
+    width: 3.25rem;
+    gap: 0;
+    padding: 0;
+    border-radius: 9999px;
+  }
+
+  .whatsapp-circle:hover .whatsapp-label,
+  .whatsapp-circle:focus-visible .whatsapp-label {
+    max-width: 0;
+    opacity: 0;
+  }
+}
+
 /* Pestañas de Proyectos: un color por tema.
    white → negro · black → blanco · color → verde */
 .project-tab-active {
