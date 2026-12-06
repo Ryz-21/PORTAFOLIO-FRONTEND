@@ -1,0 +1,56 @@
+{
+  "nav.home": "Главная",
+  "nav.about": "Обо мне",
+  "nav.projects": "Проекты",
+  "nav.services": "Навыки",
+  "nav.contact": "Контакты",
+
+  "hero.title1": "Цифровой",
+  "hero.title2": "кочевник.",
+  "hero.subtitle": "Full stack разработчик. Работаю удалённо и в гибридном формате, работаю в команде и открыт для позиций на полную занятость.",
+  "hero.ctaProjects": "Смотреть проекты",
+  "hero.ctaCv": "Скачать резюме",
+
+  "about.title": "Обо мне",
+  "about.p1": "Я full stack разработчик, специализируюсь на создании современных веб-приложений и мобильных приложений. Мне нравится превращать идеи в работающие продукты — от дизайна интерфейса до архитектуры бэкенда.",
+  "about.p2": "Люблю сложные задачи и постоянно учусь новому — независимо от языка программирования, фреймворка или инструментов, и мне нравится делиться знаниями с другими разработчиками.",
+
+  "projects.title": "Проекты",
+  "projects.subtitle": "Посмотрите мои проекты и с интересом изучите мои решения.",
+  "projects.openTab": "Открыть в новой вкладке ↗",
+  "projects.demoUnavailable": "Демо ожидает — укажите URL в src/data/projects.data.ts (видно только в разработке)",
+  "projects.system.name": "Система управления",
+  "projects.system.description": "Веб-система управления пользователями и административными процессами.",
+  "projects.ecommerce.name": "Интернет-магазин",
+  "projects.ecommerce.description": "Онлайн-магазин с каталогом товаров и оформлением заказа.",
+  "projects.portfolio.name": "Этот портфолио",
+  "projects.portfolio.description": "Сайт, который вы сейчас смотрите. React, TypeScript и Tailwind v4 с собственной системой трёх языков. То, что вы видите ниже, — настоящий код, считанный во время сборки.",
+  "projects.explorerHint": "Нажмите на папку, чтобы открыть её, и на файл, чтобы прочитать.",
+  "projects.explorerLines": "строк",
+  "projects.viewOnGithub": "Открыть репозиторий ↗",
+
+  "services.title": "Навыки",
+  "services.dev.title": "Бэкенд",
+  "services.dev.description": "Работаю со Spring Boot, Node.js, Express и базами данных SQL и NoSQL, используя библиотеки JPA, Hibernate, Security, Gateway и другие.",
+  "services.design.title": "Фронтенд",
+  "services.design.description": "Мой любимый фреймворк — Angular, но я также работаю с React и Vue и инструментами вроде TailwindCSS, Bootstrap или Material Design.",
+  "services.methodology.title": "Методология",
+  "services.methodology.description": "Оптимизирую процессы разработки с помощью гибких методологий и моделирования систем: UML, блок-схемы и понятная документация. Использую Slack для постоянной связи с командой.",
+  "services.tools.title": "Инструменты",
+  "services.tools.description": "Git для контроля версий, GitHub для совместной работы, Docker для контейнеризации, Postman и Bruno для тестирования API, а также инструменты дизайна вроде Figma или Claude Design и workflow разработки с помощью ИИ.",
+
+  "contact.title": "Контакты",
+  "contact.subtitle": "Ищете full stack разработчика в команду? Напишите мне.",
+  "contact.name": "Имя",
+  "contact.email": "Email",
+  "contact.message": "Сообщение",
+  "contact.send": "Отправить",
+  "contact.sending": "Отправка...",
+  "contact.success": "Сообщение успешно отправлено",
+  "contact.error": "Не удалось отправить сообщение",
+
+  "footer.rights": "© {year} — Все права защищены",
+  "footer.backToTop": "Наверх ↑",
+
+  "app.title": "Лео Вальдивия — Full stack разработчик"
+}

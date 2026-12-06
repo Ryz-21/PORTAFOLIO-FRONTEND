@@ -1,0 +1,56 @@
+{
+  "nav.home": "Inicio",
+  "nav.about": "Sobre mí",
+  "nav.projects": "Proyectos",
+  "nav.services": "Habilidades",
+  "nav.contact": "Contacto",
+
+  "hero.title1": "Nómada",
+  "hero.title2": "Digital.",
+  "hero.subtitle": "Desarrollador full stack. Trabajo remoto o híbrido, entrego en equipo, disponible para posiciones full time.",
+  "hero.ctaProjects": "Ver proyectos",
+  "hero.ctaCv": "Descargar CV",
+
+  "about.title": "Sobre mí",
+  "about.p1": "Soy un desarrollador de software full stack enfocado en la creación de aplicaciones web modernas y aplicaciones móviles. Me apasiona transformar ideas en productos funcionales, desde el diseño de la interfaz hasta la arquitectura del backend.",
+  "about.p2": "Amo los retos y aprender cosas nuevas constantemente sin importar el lenguaje de programación, frameworks o herramientas y me gusta compartir conocimiento con otros desarrolladores.",
+
+  "projects.title": "Proyectos",
+  "projects.subtitle": "Explora mis proyectos y diviértete explorando mis soluciones",
+  "projects.openTab": "Abrir en pestaña ↗",
+  "projects.demoUnavailable": "Demo pendiente — agrega la URL en src/data/projects.data.ts (visible solo en desarrollo)",
+  "projects.system.name": "Sistema de gestión",
+  "projects.system.description": "Sistema web de gestión de usuarios y procesos administrativos.",
+  "projects.ecommerce.name": "Web ecommerce",
+  "projects.ecommerce.description": "Tienda online con catálogo de productos y flujo de compra.",
+  "projects.portfolio.name": "Este portafolio",
+  "projects.portfolio.description": "El sitio que estás mirando. React, TypeScript y Tailwind v4, con un sistema de idiomas propio en tres lenguas. Lo que ves abajo es el código real, leído en tiempo de compilación.",
+  "projects.explorerHint": "Toca una carpeta para abrirla y un archivo para leerlo.",
+  "projects.explorerLines": "líneas",
+  "projects.viewOnGithub": "Ver repositorio ↗",
+
+  "services.title": "Habilidades",
+  "services.dev.title": "Backend",
+  "services.dev.description": "Manejo Spring Boot, Node.js, Express y bases de datos SQL y NoSQL con librerias como JPA, Hibernate, Security, Gateway, etc.",
+  "services.design.title": "Frontend",
+  "services.design.description": "Mi framework favorito es Angular, pero también manejo React y Vue y herramientas como TailwindCSS y Bootstrap o Material Design.",
+  "services.methodology.title": "Metodología",
+  "services.methodology.description": "Optimizo procesos de desarrollo usando metodologías ágiles y modelado de sistemas con UML, diagramas de flujo y documentación clara. Uso de Slack para comunicación constante con el equipo.",
+  "services.tools.title": "Herramientas",
+  "services.tools.description": "Uso de Git para control de versiones, GitHub para colaboración, Docker para contenerización, Postman y Bruno para pruebas de API, y herramientas de diseño como Figma o Claude Design y workflow de desarrollo con IA.",
+
+  "contact.title": "Contacto",
+  "contact.subtitle": "¿Buscas un perfil full stack para tu equipo? Escríbeme.",
+  "contact.name": "Nombre",
+  "contact.email": "Email",
+  "contact.message": "Mensaje",
+  "contact.send": "Enviar",
+  "contact.sending": "Enviando...",
+  "contact.success": "Mensaje enviado correctamente",
+  "contact.error": "Error al enviar el mensaje",
+
+  "footer.rights": "© {year} — Todos los derechos reservados",
+  "footer.backToTop": "Volver arriba ↑",
+
+  "app.title": "Leo Valdivia — Desarrollador Full Stack"
+}

@@ -1,13 +1,79 @@
 <!doctype html>
-<html lang="en">
+<html lang="es" dir="ltr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portafolio-app</title>
+
+    <!-- Básicos -->
+    <title>Leo Valdivia — Desarrollador Full Stack</title>
+    <meta
+      name="description"
+      content="Desarrollador full stack. Construyo aplicaciones web con React, Angular, Spring Boot y Node.js. Proyectos en vivo y disponible para posiciones full time."
+    />
+    <meta name="author" content="Leo Valdivia Suasnabar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+
+    <!-- Iconos -->
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <!-- Barra del navegador móvil (ThemeProvider actualiza este valor) -->
+    <meta name="theme-color" content="#eee7df" />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Open Graph: LinkedIn, WhatsApp, Discord -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Leo Valdivia" />
+    <meta property="og:title" content="Leo Valdivia — Desarrollador Full Stack" />
+    <meta
+      property="og:description"
+      content="Portafolio con proyectos en vivo. React, Angular, Spring Boot y Node.js. Disponible para posiciones full time."
+    />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Leo Valdivia — Desarrollador Full Stack" />
+    <meta property="og:locale" content="es_PE" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Leo Valdivia — Desarrollador Full Stack" />
+    <meta
+      name="twitter:description"
+      content="Portafolio con proyectos en vivo. React, Angular, Spring Boot y Node.js."
+    />
+    <meta name="twitter:image" content="%VITE_SITE_URL%/og-image.png" />
+
+    <!-- Datos estructurados -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Leo Valdivia Suasnabar",
+        "jobTitle": "Full Stack Developer",
+        "url": "%VITE_SITE_URL%/",
+        "image": "%VITE_SITE_URL%/og-image.png",
+        "sameAs": [
+          "https://github.com/Ryz-21",
+          "https://www.linkedin.com/in/leo-valdivia-suasnabar-049bb8370/"
+        ],
+        "knowsAbout": [
+          "React",
+          "Angular",
+          "TypeScript",
+          "Spring Boot",
+          "Node.js",
+          "Docker"
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,13 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Outfit Variable", "Outfit", ui-sans-serif, system-ui, sans-serif;
 
   --color-brand-black: #000000;
   --color-brand-white: #ffffff;
 }
 
 @layer base {
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
 
   html,
   body,
@@ -21,6 +26,10 @@
 
   html.dark body {
     @apply bg-brand-black text-brand-white;
+  }
+
+  html.color-mode body {
+    @apply bg-[#eee7df] text-[#122b22];
   }
 }
 
@@ -72,4 +81,81 @@
 .backdrop-fix {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(238, 231, 223, .64), rgba(238, 231, 223, .64)), url('/gato-nomada.png') center 25% / cover;
+  filter: saturate(1.05);
+}
+
+.color-mode .btn-alive:hover {
+  background: #122b22;
+  color: #eee7df;
+}
+
+/* Pestañas de Proyectos: un color por tema.
+   white → negro · black → blanco · color → verde */
+.project-tab-active {
+  background: #000000;
+  border-color: #000000;
+  color: #ffffff;
+}
+
+html.dark .project-tab-active {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #000000;
+}
+
+html.color-mode .project-tab-active {
+  background: #12372c;
+  border-color: #12372c;
+  color: #f4efe8;
+}
+
+html.color-mode .project-tab {
+  border-color: #12372c;
+}
+
+html.color-mode .project-tab:hover,
+html.color-mode .project-tab:focus-visible {
+  background: #12372c;
+  border-color: #12372c;
+  color: #f4efe8;
+}
+
+.color-mode .hero-color h1 span {
+  background: transparent;
+  color: inherit;
+  padding-inline: 0;
+}
+
+/* Marca del navbar: mismo criterio que las pestañas */
+.logo-mark {
+  background: #000000;
+  color: #ffffff;
+}
+
+html.dark .logo-mark {
+  background: #ffffff;
+  color: #000000;
+}
+
+html.color-mode .logo-mark {
+  background: #12372c;
+  color: #f4efe8;
+}
+
+.logo-name {
+  color: #000000;
+}
+
+html.dark .logo-name {
+  color: #ffffff;
+}
+
+html.color-mode .logo-name {
+  color: #12372c;
 }
