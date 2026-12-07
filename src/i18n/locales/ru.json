@@ -27,7 +27,7 @@
   "projects.portfolio.description": "Сайт, который вы сейчас смотрите. React, TypeScript и Tailwind v4 с собственной системой трёх языков. То, что вы видите ниже, — настоящий код, считанный во время сборки.",
   "projects.michivet.name": "MichiVet — Автоматизация",
   "projects.michivet.description": "Лендинг и интерактивное демо цифрового ассистента для независимых ветеринаров, кабинетов и ветеринарных клиник.",
-  "projects.saas.name": "Tenant — Ecommerce SaaS",
+  "projects.saas.name": "TENART — Ecommerce SaaS",
   "projects.saas.description": "Коммерческий лендинг multi-tenant ecommerce-платформы для модных брендов с визуальной настройкой, оплатой и управлением заказами.",
   "projects.explorerHint": "Нажмите на папку, чтобы открыть её, и на файл, чтобы прочитать.",
   "projects.explorerLines": "строк",
