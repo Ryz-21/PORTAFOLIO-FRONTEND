@@ -7,16 +7,16 @@ const allProjects: Project[] = [
 	{
 		id: 1,
 		kind: 'demo',
-		nameKey: 'projects.system.name',
-		descriptionKey: 'projects.system.description',
-		url: '',
+		nameKey: 'projects.michivet.name',
+		descriptionKey: 'projects.michivet.description',
+		url: 'https://michivet.leovaldiviasuasnabar.dev/',
 	},
 	{
 		id: 2,
 		kind: 'demo',
-		nameKey: 'projects.ecommerce.name',
-		descriptionKey: 'projects.ecommerce.description',
-		url: '',
+		nameKey: 'projects.saas.name',
+		descriptionKey: 'projects.saas.description',
+		url: 'https://tenant.leovaldiviasuasnabar.dev/',
 	},
 	{
 		id: 3,
@@ -29,9 +29,9 @@ const allProjects: Project[] = [
 	{
 		id: 4,
 		kind: 'demo',
-		nameKey: 'projects.michivet.name',
-		descriptionKey: 'projects.michivet.description',
-		url: 'https://michivet.leovaldiviasuasnabar.dev/',
+		nameKey: 'projects.ecommerce.name',
+		descriptionKey: 'projects.ecommerce.description',
+		url: '',
 	},
 ]
 

@@ -27,6 +27,8 @@
   "projects.portfolio.description": "The site you're looking at. React, TypeScript and Tailwind v4, with a custom three-language system. What you see below is the real code, read at build time.",
   "projects.michivet.name": "MichiVet — Automation",
   "projects.michivet.description": "Landing page and interactive demo for a digital assistant built for independent veterinarians, practices and veterinary clinics.",
+  "projects.saas.name": "Tenant — Ecommerce SaaS",
+  "projects.saas.description": "Commercial landing page for a multi-tenant ecommerce platform for fashion brands, with visual customization, payments and order management.",
   "projects.explorerHint": "Click a folder to open it and a file to read it.",
   "projects.explorerLines": "lines",
   "projects.viewOnGithub": "View repository ↗",
