@@ -23,7 +23,7 @@ export default function Proyectos() {
 
 				{/* Tabs */}
 				<div className="flex flex-wrap gap-4 mb-8">
-					{projects.map((project, index) => (
+					{projects.map((project) => (
 						<button
 							key={project.id}
 							onClick={() => setActiveId(project.id)}
@@ -33,7 +33,7 @@ export default function Proyectos() {
 									: 'border-black dark:border-white hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black'
 							}`}
 						>
-							{String(index + 1).padStart(2, '0')} — {t(project.nameKey)}
+							{t(project.nameKey)}
 						</button>
 					))}
 				</div>

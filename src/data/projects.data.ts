@@ -20,18 +20,18 @@ const allProjects: Project[] = [
 	},
 	{
 		id: 3,
+		kind: 'demo',
+		nameKey: 'projects.erase.name',
+		descriptionKey: 'projects.erase.description',
+		url: 'https://erase.leovaldiviasuasnabar.dev/',
+	},
+	{
+		id: 4,
 		kind: 'code',
 		nameKey: 'projects.portfolio.name',
 		descriptionKey: 'projects.portfolio.description',
 		url: '',
 		repo: '',
-	},
-	{
-		id: 4,
-		kind: 'demo',
-		nameKey: 'projects.ecommerce.name',
-		descriptionKey: 'projects.ecommerce.description',
-		url: '',
 	},
 ]
 
