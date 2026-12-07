@@ -25,6 +25,8 @@
   "projects.ecommerce.description": "Tienda online con catálogo de productos y flujo de compra.",
   "projects.portfolio.name": "Este portafolio",
   "projects.portfolio.description": "El sitio que estás mirando. React, TypeScript y Tailwind v4, con un sistema de idiomas propio en tres lenguas. Lo que ves abajo es el código real, leído en tiempo de compilación.",
+  "projects.michivet.name": "MichiVet — Automatización",
+  "projects.michivet.description": "Landing y demo interactiva de un asistente digital para veterinarios independientes, consultorios y clínicas veterinarias.",
   "projects.explorerHint": "Toca una carpeta para abrirla y un archivo para leerlo.",
   "projects.explorerLines": "líneas",
   "projects.viewOnGithub": "Ver repositorio ↗",

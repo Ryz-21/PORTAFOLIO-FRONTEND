@@ -26,6 +26,13 @@ const allProjects: Project[] = [
 		url: '',
 		repo: '',
 	},
+	{
+		id: 4,
+		kind: 'demo',
+		nameKey: 'projects.michivet.name',
+		descriptionKey: 'projects.michivet.description',
+		url: 'https://michivet.leovaldiviasuasnabar.dev/',
+	},
 ]
 
 /**
