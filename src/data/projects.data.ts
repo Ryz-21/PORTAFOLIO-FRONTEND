@@ -16,7 +16,7 @@ const allProjects: Project[] = [
 		kind: 'demo',
 		nameKey: 'projects.saas.name',
 		descriptionKey: 'projects.saas.description',
-		url: 'https://tenant.leovaldiviasuasnabar.dev/',
+		url: 'https://tenart.leovaldiviasuasnabar.dev/',
 	},
 	{
 		id: 3,
