@@ -1,7 +1,6 @@
 import type { AppEnvironment } from '../models/AppEnvironment'
 
-
-const DEFAULT_API_URL = 'https://site--portafolio-backend--yyjmjvs7r7bs.code.run/api'
+const DEFAULT_API_URL = import.meta.env.BACKEND_URL
 
 export const environment: AppEnvironment = {
 	production: false,
