@@ -1,3 +1,21 @@
+## [2026-12-09] — Variables de entorno y ruta del backend
+
+### Corregido
+
+- El servicio de contacto llamaba a `undefined/send-email`: Vite solo expone al navegador las variables con prefijo `VITE_`, y el `.env` definía `SITE_URL`/`BACKEND_URL` sin el prefijo.
+- La ruta del endpoint era `/send-email`; ahora es `/api/send-email`, que es donde el backend monta el controller.
+- Se normaliza la URL base para evitar la doble barra (`https://.../` + `/api/...`).
+
+### Cambios
+
+- `.env` pasa a usar `VITE_SITE_URL` y `VITE_BACKEND_URL` (sin barra final).
+- `environment.prod.ts` lee esas variables; `environment.ts` (desarrollo) apunta a `http://localhost:8787`.
+- El entorno se resuelve en `src/environments/index.ts` según `import.meta.env.PROD`.
+
+### Verificación
+
+- `npm run build` ✅.
+
 ## [2026-12-06] — Producción en Cloudflare Pages
 
 ## Corregido
