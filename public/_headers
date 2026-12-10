@@ -1,0 +1,4 @@
+# Fuerza la descarga del CV en vez de abrirlo en el navegador.
+# Safari en iOS ignora el atributo `download` del <a>.
+/cv/*
+  Content-Disposition: attachment
